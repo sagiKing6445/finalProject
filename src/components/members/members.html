@@ -1,0 +1,6 @@
+<div class="header"> Our Members</div>
+
+<div class="background">
+<div *ngFor="let item of MemArr">
+  <app-members-component [pro]="item" (notify)= "onNotify($event)" ></app-members-component>
+</div>

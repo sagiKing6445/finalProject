@@ -1,0 +1,33 @@
+<form [formGroup]="form">
+<div class ="background"> 
+<div class = "block">
+<div style ="margin: 20px"> 
+
+<input  type="text" formControlName="username" style="display: block; margin: 0 auto;" placeholder="Enter your username">
+
+</div>
+
+<div style ="margin: 20px"> 
+
+<input  type="text" formControlName="fileLink" style="display: block; margin: 0 auto;" placeholder="Enter your fileLink">
+
+</div>
+
+<div style ="margin: 20px"> 
+<input type="password" formControlName="password" style="display: block; margin: 0 auto;" placeholder="Enter your password">
+</div>
+<div style ="margin: 20px; text-align: center;"> 
+
+    <button (click)="goToMain()" style="margin: 10px;"> login   </button>
+    <button (click)="goToSignUp()" style="margin: 10px;"> Sign Up   </button>
+    <button (click)="goToDelete()" style="margin: 10px;"> Delete User  </button>
+
+    <div *ngIf="errorMessage" style="color: red; margin-top: 10px;">
+        {{ errorMessage }}
+    </div>
+</div>
+</div>
+</div>
+</form>
+
+
